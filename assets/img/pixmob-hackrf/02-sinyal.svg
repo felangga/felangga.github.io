@@ -1,7 +1,7 @@
 <svg xmlns='http://www.w3.org/2000/svg' width='1240' height='700' viewBox='0 0 1240 700'>
 <rect width='1240' height='700' fill='#ffffff'/>
-<text x='60' y='58' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='30' fill='#1f2430' font-weight='bold' text-anchor='start' >Bentuk sinyalnya: hidup dan mati</text>
-<text x='60' y='92' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='17' fill='#6b7280' font-weight='normal' text-anchor='start' >Gelombang radio dinyalakan dan dimatikan mengikuti pola bit. Ini namanya OOK (on-off keying).</text>
+<text x='60' y='58' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='30' fill='#1f2430' font-weight='bold' text-anchor='start' >The signal: on and off</text>
+<text x='60' y='92' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='17' fill='#6b7280' font-weight='normal' text-anchor='start' >The carrier is switched on and off following the bit pattern. That is OOK, on-off keying.</text>
 <line x1='60' y1='212' x2='60' y2='334' stroke='#e5e7eb' stroke-width='1'/>
 <line x1='153' y1='212' x2='153' y2='334' stroke='#e5e7eb' stroke-width='1'/>
 <line x1='246' y1='212' x2='246' y2='334' stroke='#e5e7eb' stroke-width='1'/>
@@ -54,11 +54,11 @@
 <line x1='60' y1='362' x2='1176' y2='362' stroke='#6b7280' stroke-width='1.5'/>
 <line x1='60' y1='355' x2='60' y2='369' stroke='#6b7280' stroke-width='1.5'/>
 <line x1='1176' y1='355' x2='1176' y2='369' stroke='#6b7280' stroke-width='1.5'/>
-<text x='618.0' y='392' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#6b7280' font-weight='normal' text-anchor='middle' >satu kotak = 510 mikrodetik, satu detik memuat hampir 2000 bit</text>
-<text x='60' y='454' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='20' fill='#1f2430' font-weight='bold' text-anchor='start' >Satu pesan utuh: 2 byte pembuka, lalu 9 byte isi</text>
+<text x='618.0' y='392' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#6b7280' font-weight='normal' text-anchor='middle' >one cell = 510 microseconds, one second carries almost 2000 bits</text>
+<text x='60' y='454' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='20' fill='#1f2430' font-weight='bold' text-anchor='start' >One whole message: 2 opening bytes, then 9 payload bytes</text>
 <rect x='60.0' y='470' width='203.6' height='70' fill='#f3f4f6' stroke='#9ca3af' stroke-width='2'/>
-<text x='161.8181818181818' y='500' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#9ca3af' font-weight='bold' text-anchor='middle' >pembuka</text>
-<text x='161.8181818181818' y='520' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='13' fill='#9ca3af' font-weight='normal' text-anchor='middle' >2 byte</text>
+<text x='161.8181818181818' y='500' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#9ca3af' font-weight='bold' text-anchor='middle' >preamble</text>
+<text x='161.8181818181818' y='520' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='13' fill='#9ca3af' font-weight='normal' text-anchor='middle' >2 bytes</text>
 <rect x='263.6' y='470' width='101.8' height='70' fill='#fffbeb' stroke='#f59e0b' stroke-width='2'/>
 <text x='314.5454545454545' y='514' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='19' fill='#f59e0b' font-weight='bold' text-anchor='middle' >D0</text>
 <rect x='365.5' y='470' width='101.8' height='70' fill='#f9fafb' stroke='#9ca3af' stroke-width='2'/>
@@ -77,6 +77,6 @@
 <text x='1027.272727272727' y='514' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='19' fill='#9ca3af' font-weight='bold' text-anchor='middle' >0</text>
 <rect x='1078.2' y='470' width='101.8' height='70' fill='#fffbeb' stroke='#f59e0b' stroke-width='2'/>
 <text x='1129.0909090909088' y='514' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='19' fill='#f59e0b' font-weight='bold' text-anchor='middle' >D8</text>
-<text x='60' y='578' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#1f2430' font-weight='normal' text-anchor='start' >G, R, B menentukan warna (masing-masing 6 bit). D5 dan D6 menentukan gerakan: redup pelan, berkedip, atau menyala naik.</text>
-<text x='60' y='604' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#1f2430' font-weight='normal' text-anchor='start' >D0 dan D8 adalah kode pemeriksa. Kalau salah, gelang diam saja walaupun sinyalnya rapi.</text>
+<text x='60' y='578' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#1f2430' font-weight='normal' text-anchor='start' >G, R and B set the colour, 6 bits each. D5 and D6 set the motion: slow fade, blink, or rise.</text>
+<text x='60' y='604' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#1f2430' font-weight='normal' text-anchor='start' >D0 and D8 are the check bytes. Get them wrong and the band stays dark even though the signal looks clean.</text>
 </svg>
