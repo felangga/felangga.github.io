@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1240' height='560' viewBox='0 0 1240 560'>
+<defs><marker id='ah' markerWidth='10' markerHeight='10' refX='8' refY='3.2' orient='auto'><path d='M0,0 L8,3.2 L0,6.4 z' fill='#f59e0b'/></marker></defs>
+<rect width='1240' height='560' fill='#ffffff'/>
+<text x='60' y='62' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='30' fill='#1f2430' font-weight='bold' text-anchor='start' >Kenapa frekuensinya 433,92 MHz</text>
+<text x='60' y='96' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='17' fill='#6b7280' font-weight='normal' text-anchor='start' >Angka ini tidak dipilih, tapi hasil hitungan dari satu komponen di dalam gelang.</text>
+<rect x='60' y='150' width='330' height='190' rx='14' fill='#fbfbfd' stroke='#e5e7eb' stroke-width='2'/>
+<text x='84' y='194' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='18' fill='#6b7280' font-weight='bold' text-anchor='start' >1. Kristal di dalam gelang</text>
+<text x='84' y='250' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='40' fill='#1f2430' font-weight='bold' text-anchor='start' >27,13827 MHz</text>
+<text x='84' y='288' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#6b7280' font-weight='normal' text-anchor='start' >komponen logam kecil</text>
+<text x='84' y='312' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#6b7280' font-weight='normal' text-anchor='start' >berdiri di sebelah chip penerima</text>
+<rect x='460' y='150' width='330' height='190' rx='14' fill='#fbfbfd' stroke='#e5e7eb' stroke-width='2'/>
+<text x='484' y='194' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='18' fill='#6b7280' font-weight='bold' text-anchor='start' >2. Dikali 16 di dalam chip</text>
+<text x='484' y='250' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='40' fill='#1f2430' font-weight='bold' text-anchor='start' >434,2123 MHz</text>
+<text x='484' y='288' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#6b7280' font-weight='normal' text-anchor='start' >osilator lokal, tidak dipancarkan</text>
+<text x='484' y='312' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#6b7280' font-weight='normal' text-anchor='start' >hanya dipakai untuk mendengar</text>
+<rect x='860' y='150' width='330' height='190' rx='14' fill='#fffaf0' stroke='#f59e0b' stroke-width='2'/>
+<text x='884' y='194' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='18' fill='#6b7280' font-weight='bold' text-anchor='start' >3. Turun 330 kHz</text>
+<text x='884' y='250' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='40' fill='#f59e0b' font-weight='bold' text-anchor='start' >433,92 MHz</text>
+<text x='884' y='288' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#6b7280' font-weight='normal' text-anchor='start' >inilah frekuensi yang harus</text>
+<text x='884' y='312' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='15' fill='#6b7280' font-weight='normal' text-anchor='start' >kita pancarkan dari laptop</text>
+<line x1='408' y1='245.0' x2='442' y2='245.0' stroke='#f59e0b' stroke-width='3' marker-end='url(#ah)'/>
+<line x1='808' y1='245.0' x2='842' y2='245.0' stroke='#f59e0b' stroke-width='3' marker-end='url(#ah)'/>
+<rect x='60' y='400' width='1130' height='108' rx='14' fill='#f0fdfa' stroke='#0d9488' stroke-width='2'/>
+<text x='84' y='440' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='18' fill='#0d9488' font-weight='bold' text-anchor='start' >Kenapa bukan frekuensi lain</text>
+<text x='84' y='472' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#1f2430' font-weight='normal' text-anchor='start' >Kristal versi Eropa 24,8117 MHz jadi 868 MHz. Versi Amerika 26,1522 MHz jadi 915 MHz. Kalau kristal ini dikali 32 baru 868 MHz,</text>
+<text x='84' y='496' font-family='DejaVu Sans, Helvetica, Arial, sans-serif' font-size='16' fill='#1f2430' font-weight='normal' text-anchor='start' >dikali 35 jadi 949 MHz yang di luar pita bebas. Hanya jalur kali 16 yang menghasilkan angka sah.</text>
+</svg>
